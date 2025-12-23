@@ -1,0 +1,24 @@
+.cartButton {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #fff;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.cartButton:hover {
+  background: #cfcfcf;
+}
+
+.cartButton.added {
+  background: #e0e0e0;
+  color: #222;
+}
+
+.cartButton.added:hover {
+  background: #cfcfcf;
+}
